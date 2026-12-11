@@ -1,0 +1,13 @@
+# Python virtual environments and compiled cache files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local secrets and editor configuration
+.env
+.vscode/
+
+# Model weights (keep empty-folder placeholder files and legacy reference checkpoint)
+*.pth
+!.gitkeep
+!Previous work/Deepfake-Detection/models/efficientnet_b0_stage2_best.pth
