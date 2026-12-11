@@ -10,4 +10,4 @@ __pycache__/
 .idea/
 
 # Model artifacts are supplied and verified separately.
-models/*.pth
+#models/*.pth
